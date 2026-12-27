@@ -62,3 +62,4 @@ Most mornings start with the Device Setup panel, confirming the editor sees the 
 M Audio and Oxygen Pro are trademarks of their respective owner. The editor is a configuration tool for that hardware, and this page is an independent write-up, not an official vendor document.
 
 <!-- m:35a870a905 -->
+
